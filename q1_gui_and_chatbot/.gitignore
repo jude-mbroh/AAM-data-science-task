@@ -1,0 +1,35 @@
+# === SECURITY REMINDER — do not commit your API key ===
+.env
+
+# Note: the user can modify the entries below as needed
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+dist/
+build/
+.venv/
+venv/
+env/
+.env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Output files (generated at runtime)
+*.xlsx
